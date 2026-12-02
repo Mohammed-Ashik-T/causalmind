@@ -1,0 +1,46 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Next.js
+node_modules/
+.next/
+out/
+.turbo/
+
+# Local IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated datasets
+data/raw/*
+data/processed/*
+data/synthetic/*
+
+# Model artifacts: exclude all by default
+artifacts/models/*
+artifacts/experiments/*
+artifacts/reports/*
+
+# Include only the two models required by the current API
+!artifacts/models/robustness_v1/
+!artifacts/models/robustness_v1/failure_prediction_model.joblib
+!artifacts/models/isolation_forest.joblib

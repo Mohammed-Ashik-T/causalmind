@@ -1,0 +1,57 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Linting
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and model artifacts
+data/raw/*
+data/processed/*
+data/synthetic/*
+artifacts/models/*
+artifacts/experiments/*
+artifacts/reports/*
+
+# Keep directory documentation
+!data/raw/README.md
+!data/processed/README.md
+!data/synthetic/README.md
+!artifacts/models/README.md
+!artifacts/experiments/README.md
+!artifacts/reports/README.md
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
